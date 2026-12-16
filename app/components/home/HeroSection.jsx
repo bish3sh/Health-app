@@ -84,7 +84,7 @@ export default function HeroSection() {
         </div>
       </div>
 
-      <div className="glass-pill-bar absolute top-[82%] sm:top-[84%] left-[5%] md:left-[15%] lg:left-[18%] w-[90%] md:w-[70%] lg:w-[64%] rounded-full bg-white/20 backdrop-blur-md border border-white/35 shadow-lg text-white px-4 py-6">
+      {/* <div className="glass-pill-bar absolute top-[82%] sm:top-[84%] left-[5%] md:left-[15%] lg:left-[18%] w-[90%] md:w-[70%] lg:w-[64%] rounded-full bg-white/20 backdrop-blur-md border border-white/35 shadow-lg text-white px-4 py-6">
         <div className="flex flex-col sm:flex-row items-center justify-between">
           {highlights.map((item, index) => (
             <div
@@ -107,7 +107,7 @@ export default function HeroSection() {
             </div>
           ))}
         </div>
-      </div>
+      </div> */}
 
       {/* <a
         href="https://wa.me/9779849762189"
